@@ -1,0 +1,11 @@
+[package]
+name = "sms-bridge"
+version = "0.1.0"
+edition = "2021"
+description = "Read and send your phone's SMS on the desktop via the SMS Gate Local Server API."
+
+[dependencies]
+iced = { version = "0.13", features = ["tokio"] }
+reqwest = { version = "0.12", default-features = false, features = ["json", "rustls-tls"] }
+serde = { version = "1", features = ["derive"] }
+serde_json = "1"
